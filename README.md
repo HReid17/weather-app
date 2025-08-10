@@ -38,4 +38,4 @@ A React-based weather application that lets users search for locations, view rea
 📝 To-Do / Future Improvements
 
     Implement geolocation support for locations outside of Europe
-    Improve mobile responsiveness
+    Improve mobile responsiveness# weather-app

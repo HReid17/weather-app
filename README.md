@@ -1,41 +1,70 @@
-🌤️ Weather App
+# 🌤️ React Weather App  
 
-A React-based weather application that lets users search for locations, view real-time weather data, and save favourite locations for quick access.
+A responsive React-based weather application that allows users to search for locations, view real-time weather conditions, and save favourite cities for quick access. Built with React and powered by the OpenWeather API.  
+
+---
+
+## 📌 Features  
+- 🔍 Search locations by city name (e.g., London, New York).  
+- 🌡 View current weather including temperature, condition icon, and city name.  
+- ⭐ Save favourites for instant access.  
+- 📂 Dropdown menu for quick switching between saved locations.  
+- 🚫 Duplicate prevention to avoid saving the same location twice.  
+- ✅ Validation checks to ensure only real, valid locations are saved.  
+- 🔔 Popup feedback when saving locations or encountering errors.  
+
+---
+
+## 🛠️ Technologies Used  
+- ⚛️ React – UI rendering and state management  
+- 📜 JavaScript (ES6+)  
+- 🎨 CSS – custom styling  
+- ☁️ OpenWeather API – real-time weather data  
+- ⚡ Vite – fast build and development tool  
+
+---
+
+## 💻 Installation & Running the App  
+
+1. Clone the repository  
+   ```bash
+   git clone https://github.com/<your-username>/react-weather-app.git
+   cd react-weather-app
 
 
-📌 Features
+2. Install dependencies
 
-    Search for locations by city name (e.g., "London", "New York").
-
-    View current weather including temperature, weather icon, and location name.
-
-    Save favourite locations for quick access.
-
-    Dropdown favourites menu to load weather instantly for saved locations.
-
-    Duplicate prevention so the same location cannot be saved twice.
-
-    Validation to only save real, valid locations with available weather data.
-
-    Popup feedback when saving locations or encountering errors.
+    npm install
 
 
-🛠️ Technologies Used
+3. Set up environment variables
 
-    React – UI rendering and state management
-    JavaScript (ES6+)
-    CSS – custom styling
-    OpenWeather API – location and weather data
-    Vite 
+Create a file named .env in the root directory.
 
-💡 Usage
+Add your OpenWeather API key:
+    VITE_OPENWEATHER_API_KEY=your_api_key_here
 
-    Search – Type a city name and press Enter.
-    Save Location – Click "Save Location" to store it in favourites.
-    View Favourites – Click "My Locations" to open the dropdown and select a saved city.
-    Weather Display – Sidebar shows weather icon, temperature, and city name.
 
-📝 To-Do / Future Improvements
+4. Run the development server
 
-    Implement geolocation support for locations outside of Europe
-    Improve mobile responsiveness# weather-app
+    npm run dev
+
+
+5. Open your browser and go to:
+http://localhost:5173
+
+---
+
+## 💡 Usage
+
+1. Search – Type a city name and press Enter.
+2. Save Location – Click "Save Location" to add it to favourites.
+3. View Favourites – Open "My Locations" dropdown and pick a city.
+4. Weather Display – Sidebar shows condition icon, temperature, and city name.
+
+---
+
+## 📝 To-Do / Future Improvements
+
+📍 Add geolocation support to detect user’s location.
+📱 Improve mobile responsiveness.
